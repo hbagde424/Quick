@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Create Account — Quick Tricks by Sahil Sir</title>
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#16213E">
+  <link rel="icon" href="/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Quick Tricks">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div id="nav-mount"></div>
+
+<section class="form-page">
+  <div class="form-card">
+    <p class="eyebrow">Get started</p>
+    <h2>Create your account</h2>
+    <div class="form-msg" id="msg"></div>
+    <form id="register-form">
+      <div class="field"><label>Full name</label><input type="text" name="name" required autocomplete="name"></div>
+      <div class="field"><label>Email</label><input type="email" name="email" required autocomplete="email"></div>
+      <div class="field"><label>Password</label><input type="password" name="password" required minlength="6" autocomplete="new-password"></div>
+      <button class="btn btn-primary btn-block" type="submit">Create Account</button>
+    </form>
+    <p class="form-switch">Already have an account? <a href="/login.html">Log in</a></p>
+  </div>
+</section>
+
+<script src="/js/api.js"></script>
+<script src="/js/auth.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Courses — Quick Tricks by Sahil Sir</title>
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#16213E">
+  <link rel="icon" href="/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Quick Tricks">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div id="nav-mount"></div>
+
+<section class="section container">
+  <div class="dash-header">
+    <div>
+      <p class="eyebrow">Dashboard</p>
+      <h1 id="greeting">My Courses</h1>
+    </div>
+    <a href="/courses.html" class="btn btn-primary">Browse more courses</a>
+  </div>
+
+  <div class="grid" id="my-courses">
+    <p class="muted">Loading…</p>
+  </div>
+
+  <div class="section" style="padding-bottom:0;">
+    <p class="eyebrow">Order history</p>
+    <h2>Payments</h2>
+    <div id="orders-mount"><p class="muted">Loading…</p></div>
+  </div>
+
+  <div class="section" style="padding-bottom:0;">
+    <p class="eyebrow">Share your experience</p>
+    <h2>Leave a testimonial</h2>
+    <div class="form-msg" id="testi-msg"></div>
+    <form id="testi-form" style="max-width:520px;">
+      <div class="field"><textarea name="message" rows="3" placeholder="How has Quick Tricks helped your prep?" required></textarea></div>
+      <button class="btn btn-primary" type="submit">Post Testimonial</button>
+    </form>
+  </div>
+</section>
+
+<script src="/js/api.js"></script>
+<script src="/js/dashboard.js"></script>
+</body>
+</html>

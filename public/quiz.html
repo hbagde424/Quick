@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Daily Free Quiz — Quick Tricks by Sahil Sir</title>
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#16213E">
+  <link rel="icon" href="/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Quick Tricks">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div id="nav-mount"></div>
+
+<section class="section container">
+  <p class="eyebrow">Test yourself</p>
+  <h1 id="quiz-title">Daily Free Quiz</h1>
+  <p class="lead" id="quiz-desc">Loading…</p>
+
+  <div style="display:grid;grid-template-columns:1.6fr 1fr;gap:40px;align-items:start;margin-top:24px;">
+    <div id="quiz-mount"><p class="muted">Loading questions…</p></div>
+
+    <div class="form-card">
+      <p class="eyebrow">Leaderboard</p>
+      <h2>Top scores</h2>
+      <div id="leaderboard-mount"><p class="muted">Loading…</p></div>
+    </div>
+  </div>
+</section>
+
+<script src="/js/api.js"></script>
+<script src="/js/quiz.js"></script>
+</body>
+</html>

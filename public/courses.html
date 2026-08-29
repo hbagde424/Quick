@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>All Courses — Quick Tricks by Sahil Sir</title>
+  <link rel="manifest" href="/manifest.json">
+  <meta name="theme-color" content="#16213E">
+  <link rel="icon" href="/icons/favicon-32.png">
+  <link rel="apple-touch-icon" href="/icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Quick Tricks">
+<link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+<div id="nav-mount"></div>
+
+<section class="section container">
+  <p class="eyebrow">Batches</p>
+  <h1>All courses</h1>
+  <p class="lead">Pick a batch and start learning speed techniques today.</p>
+
+  <div style="margin:24px 0;">
+    <input type="text" id="search" placeholder="Search courses…" style="width:100%;max-width:360px;padding:11px 14px;border:2px solid var(--ink);border-radius:8px;font-family:inherit;background:var(--card-bg);margin-bottom:14px;">
+    <div class="filter-row" id="category-filters"></div>
+  </div>
+
+  <div class="grid" id="course-grid">
+    <p class="muted">Loading courses…</p>
+  </div>
+</section>
+
+<footer class="footer container">
+  <div class="footer-inner">
+    <div><strong>Quick Tricks by Sahil Sir</strong></div>
+    <div class="muted">© 2026</div>
+  </div>
+</footer>
+
+<script src="/js/api.js"></script>
+<script src="/js/courses.js"></script>
+</body>
+</html>
