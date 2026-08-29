@@ -4,7 +4,7 @@
   "description": "Full-stack coaching platform (Node.js + built-in SQLite + vanilla frontend) — inspired by Quick Tricks by Sahil Sir.",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "start": "node --experimental-sqlite server.js"
   },
   "engines": {
     "node": ">=22.5.0"
